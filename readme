@@ -1,0 +1,10 @@
+Brazilian-Ecommerce-Analytics/
+│
+├── ecommerce_analysis.ipynb
+├── README.md
+├── requirements.txt
+│
+└── dashboard/
+    ├── app.py
+    ├── data/
+    └── assets/
