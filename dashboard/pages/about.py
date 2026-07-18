@@ -44,5 +44,5 @@ def render(notebook_content):
     st.markdown(notebook_content["about.future_work"])
 
     st.subheader("GitHub Repository")
-    st.markdown("[GitHub Repository Link](https://github.com/anuragx02/)")
+    st.markdown("[GitHub Repository Link](https://github.com/anuragx02/Exploratory-Data-Analysis)")
 
