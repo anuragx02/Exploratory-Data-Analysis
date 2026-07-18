@@ -4,6 +4,12 @@ An end-to-end analytics project built on the Olist Brazilian e-commerce dataset 
 
 This project started as a Jupyter Notebook analysis and was then migrated into a recruiter-friendly business intelligence dashboard while preserving the notebook as the analytical source of truth.
 
+## Dataset Source
+
+**Official Kaggle Dataset:** [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+If you are reviewing this project, you can inspect the original dataset directly on Kaggle and compare it with the dashboard insights presented here.
+
 ## Why This Project Matters
 
 This project demonstrates the ability to:
@@ -215,6 +221,8 @@ Possible next steps include:
 ## Dataset
 
 This project uses the Olist Brazilian e-commerce dataset and related supporting files stored locally in `dashboard/data/`.
+
+Direct dataset link: [https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
 ## Contact
 
