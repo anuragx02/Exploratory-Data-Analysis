@@ -1,0 +1,2 @@
+f_statistic,p_value,alpha,decision,interpretation
+3132.01,0.0,0.05,Reject the null hypothesis.,Average delivery time differs significantly across review scores.

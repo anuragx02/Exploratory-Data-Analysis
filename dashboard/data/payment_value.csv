@@ -1,0 +1,5 @@
+payment_type,Avg_Order_Value,Orders,Payment Method
+credit_card,167.17,76795,Credit Card
+boleto,145.03,19784,Boleto
+debit_card,142.67,1529,Debit Card
+voucher,141.31,5775,Voucher

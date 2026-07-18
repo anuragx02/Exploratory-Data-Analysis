@@ -1,0 +1,21 @@
+customer_unique_id,Recency,Frequency,CLV,R_Score,F_Score,M_Score,RFM_Score,Segment,Customer
+0a0a92112bd4c708ca5fde585afaa872,384,1,13664.08,2,1,4,214,At Risk,Customer 1
+46450c74a0d8c5ca9395da1daac6c120,61,3,9553.02,4,4,4,444,At Risk,Customer 2
+da122df9eeddfedc1dc1f5349a1a690c,565,2,7571.63,1,4,4,144,Champions,Customer 3
+763c8b1c9c68a0229c42c9fc6f662b93,95,1,7274.88,4,2,4,424,At Risk,Customer 4
+dc4802a71eae9be1dd28f5d788ceb526,612,1,6929.31,1,4,4,144,Champions,Customer 5
+459bef486812aa25204be022145caa62,84,1,6922.21,4,2,4,424,At Risk,Customer 6
+ff4159b92c40ebe40454e3e6a7c35ed6,511,1,6726.66,1,4,4,144,Champions,Customer 7
+4007669dec559734d6f53e029e360987,328,1,6081.54,2,1,4,214,At Risk,Customer 8
+5d0a2980b292d049061542014e8960bf,98,1,4809.44,4,2,4,424,At Risk,Customer 9
+eebb5dda148d3893cdaf5b5ca3040ccb,547,1,4764.34,1,4,4,144,Champions,Customer 10
+48e1ac109decbb87765a3eade6854098,118,1,4681.78,4,2,4,424,At Risk,Customer 11
+c8460e4251689ba205045f3ea17884a1,71,4,4655.91,4,4,4,444,At Risk,Customer 12
+edde2314c6c30e864a128ac95d6b2112,75,1,4513.32,4,4,4,444,At Risk,Customer 13
+a229eba70ec1c2abef51f04987deb7a5,139,1,4445.5,4,3,4,434,At Risk,Customer 14
+edf81e1f3070b9dac83ec83dacdbb9bc,547,1,4194.76,1,4,4,144,Champions,Customer 15
+fa562ef24d41361e476e748681810e1e,203,1,4175.26,3,4,4,344,At Risk,Customer 16
+ca27f3dac28fb1063faddd424c9d95fa,81,1,4163.51,4,4,4,444,At Risk,Customer 17
+055ec572ac7f3c7bdd04a183830ebe59,456,2,4053.08,1,4,4,144,Champions,Customer 18
+5e713be0853d8986528d7869a0811d2b,620,1,4042.74,1,2,4,124,Champions,Customer 19
+58483a1c055dfb600f57c5b867174542,135,1,4034.44,4,2,4,424,At Risk,Customer 20

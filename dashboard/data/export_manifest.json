@@ -1,0 +1,26 @@
+{
+  "generated_files": [
+    "anova_results.csv",
+    "category_revenue.csv",
+    "category_summary.csv",
+    "chi_square_results.csv",
+    "clv.csv",
+    "customer_revenue.csv",
+    "delivery_review.csv",
+    "delivery_state.csv",
+    "master_df.csv",
+    "monthly_orders.csv",
+    "monthly_revenue.csv",
+    "pareto_df.csv",
+    "payment_summary.csv",
+    "payment_value.csv",
+    "retention.csv",
+    "retention_curve.csv",
+    "rfm.csv",
+    "segment_counts.csv",
+    "segment_revenue.csv",
+    "state_revenue.csv",
+    "top_clv.csv"
+  ],
+  "source_notebook": "notebook3ae3de3e61.ipynb"
+}

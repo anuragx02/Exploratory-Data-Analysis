@@ -1,0 +1,2 @@
+chi_square_statistic,p_value,degrees_of_freedom,alpha,decision,interpretation
+9.95,0.869094374732485,16,0.05,Fail to reject the null hypothesis.,No statistically significant association found.
